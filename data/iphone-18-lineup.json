@@ -1,0 +1,246 @@
+{
+  "lineup": "iPhone 18",
+  "announced": "2026-09-09",
+  "released": "2026-09-18",
+  "audit_metadata": {
+    "last_verified": "2026-11-27",
+    "sources": [
+      "https://support.apple.com/148590",
+      "https://support.apple.com/148591",
+      "https://everymac.com/systems/apple/iphone/all-current-iphone-models.html",
+      "https://theapplewiki.com/wiki/iPhone19,3",
+      "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+      "https://www.abt.com (AT&T iPhone 18 Pro/Pro Max listings)",
+      "https://www.bestbuy.com (AT&T iPhone 18 Pro Max listings)",
+      "https://www.shi.com",
+      "https://provantage.com"
+    ],
+    "data_notes": [
+      "Covers iPhone 18-branded models only. iPhone Duo (foldable, announced the same day) is not included.",
+      "battery_mah for eSIM-only models comes from China 3C regulatory filings; Apple has only published nano-SIM capacities (EU energy labels).",
+      "Retail order SKUs cover US and China mainland only. All 32 US SKUs confirmed against retailer listings (Abt, Best Buy, SHI, Provantage); AT&T-model listings use the same LL/A part numbers as unlocked. AT&T and T-Mobile websites do not show Apple part numbers. China SKUs unverified.",
+      "EMC numbers and SIM types per EveryMac (marked provisional there).",
+      "price_usd is Apple's unlocked US price at launch; verified flag refers to the SKU number only, not description or price."
+    ],
+    "audit_notes": [
+      "China A3715 and A3718 SIM type set to Dual Nano-SIM + eSIM; global A3714 and A3717 set to Nano-SIM + Dual eSIM (per EveryMac).",
+      "Added EMC regulatory numbers for all 8 regional variants (per EveryMac).",
+      "Added missing battery_mah values for A3713 (4288) and A3714 (4056).",
+      "Added battery_source to each variant: nano-SIM figures from Apple/EU energy labels, eSIM figures from China 3C filings.",
+      "Per-SKU verified flag and note added. 2026-11-27: all 32 US SKUs confirmed via retailer listings (color and storage matched, none contradicted). China SKUs unverified.",
+      "Expanded UAE to United Arab Emirates.",
+      "Replaced release_year with announced (2026-09-09) and released (2026-09-18) dates.",
+      "Added description (Apple store naming: model, storage, color) to all SKUs and unlocked US price_usd to US SKUs, per apple.com store, 2026-11-27."
+    ]
+  },
+  "unreleased_models": [
+    {
+      "model": "iPhone 18",
+      "status": "Unreleased (expected early 2027)"
+    },
+    {
+      "model": "iPhone 18e",
+      "status": "Unreleased (expected early 2027)"
+    }
+  ],
+  "models": [
+    {
+      "model": "iPhone 18 Pro",
+      "display_inches": 6.3,
+      "internal_identifiers": ["iPhone19,2"],
+      "colors": ["Black", "Silver", "Glacier", "Burgundy"],
+      "storage_options": ["256GB", "512GB", "1TB", "2TB"],
+      "regional_hardware_variants": [
+        {
+          "model_number": "A3472",
+          "emc_number": "9186",
+          "internal_identifier": "iPhone19,2",
+          "regions": ["United States", "Puerto Rico"],
+          "sim_type": "Dual eSIM (no physical SIM tray)",
+          "mmwave_5g": true,
+          "battery_mah": 4288,
+          "battery_source": "China 3C filing (not confirmed by Apple)"
+        },
+        {
+          "model_number": "A3713",
+          "emc_number": "9192",
+          "internal_identifier": "iPhone19,2",
+          "regions": [
+            "Canada",
+            "Mexico",
+            "Japan",
+            "Guam",
+            "U.S. Virgin Islands",
+            "Saudi Arabia",
+            "United Arab Emirates",
+            "Oman",
+            "Kuwait",
+            "Bahrain",
+            "Qatar"
+          ],
+          "sim_type": "Dual eSIM (no physical SIM tray)",
+          "mmwave_5g": false,
+          "battery_mah": 4288,
+          "battery_source": "China 3C filing (not confirmed by Apple)"
+        },
+        {
+          "model_number": "A3714",
+          "emc_number": "9193",
+          "internal_identifier": "iPhone19,2",
+          "regions": ["Global (Other countries and regions)"],
+          "sim_type": "Nano-SIM + Dual eSIM",
+          "mmwave_5g": false,
+          "battery_mah": 4056,
+          "battery_source": "Apple / EU energy label"
+        },
+        {
+          "model_number": "A3715",
+          "emc_number": "9194",
+          "internal_identifier": "iPhone19,2",
+          "regions": ["China mainland"],
+          "sim_type": "Dual Nano-SIM + eSIM",
+          "mmwave_5g": false,
+          "battery_mah": 4056,
+          "battery_source": "Apple / EU energy label"
+        }
+      ],
+      "retail_order_skus": {
+        "US_A3472": [
+          { "sku": "MJQ34LL/A", "description": "iPhone 18 Pro 256GB Black", "color": "Black", "storage": "256GB", "price_usd": 1199, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJQ74LL/A", "description": "iPhone 18 Pro 512GB Black", "color": "Black", "storage": "512GB", "price_usd": 1399, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJQC4LL/A", "description": "iPhone 18 Pro 1TB Black", "color": "Black", "storage": "1TB", "price_usd": 1799, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJQG4LL/A", "description": "iPhone 18 Pro 2TB Black", "color": "Black", "storage": "2TB", "price_usd": 2399, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJQ44LL/A", "description": "iPhone 18 Pro 256GB Silver", "color": "Silver", "storage": "256GB", "price_usd": 1199, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJQ84LL/A", "description": "iPhone 18 Pro 512GB Silver", "color": "Silver", "storage": "512GB", "price_usd": 1399, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJQD4LL/A", "description": "iPhone 18 Pro 1TB Silver", "color": "Silver", "storage": "1TB", "price_usd": 1799, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJQH4LL/A", "description": "iPhone 18 Pro 2TB Silver", "color": "Silver", "storage": "2TB", "price_usd": 2399, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJQ64LL/A", "description": "iPhone 18 Pro 256GB Glacier", "color": "Glacier", "storage": "256GB", "price_usd": 1199, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJQA4LL/A", "description": "iPhone 18 Pro 512GB Glacier", "color": "Glacier", "storage": "512GB", "price_usd": 1399, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJQF4LL/A", "description": "iPhone 18 Pro 1TB Glacier", "color": "Glacier", "storage": "1TB", "price_usd": 1799, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJQK4LL/A", "description": "iPhone 18 Pro 2TB Glacier", "color": "Glacier", "storage": "2TB", "price_usd": 2399, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T), SHI" },
+          { "sku": "MJQ54LL/A", "description": "iPhone 18 Pro 256GB Burgundy", "color": "Burgundy", "storage": "256GB", "price_usd": 1199, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJQ94LL/A", "description": "iPhone 18 Pro 512GB Burgundy", "color": "Burgundy", "storage": "512GB", "price_usd": 1399, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T), Provantage" },
+          { "sku": "MJQE4LL/A", "description": "iPhone 18 Pro 1TB Burgundy", "color": "Burgundy", "storage": "1TB", "price_usd": 1799, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T), Provantage, SHI" },
+          { "sku": "MJQJ4LL/A", "description": "iPhone 18 Pro 2TB Burgundy", "color": "Burgundy", "storage": "2TB", "price_usd": 2399, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T), Provantage" }
+        ],
+        "China_A3715": [
+          { "sku": "MJT74CH/A", "description": "iPhone 18 Pro 256GB Black", "color": "Black", "storage": "256GB", "verified": false, "note": "Listed by EveryMac, marked provisional" },
+          { "sku": "MJTC4CH/A", "description": "iPhone 18 Pro 512GB Black", "color": "Black", "storage": "512GB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJTG4CH/A", "description": "iPhone 18 Pro 1TB Black", "color": "Black", "storage": "1TB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJTL4CH/A", "description": "iPhone 18 Pro 2TB Black", "color": "Black", "storage": "2TB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJT84CH/A", "description": "iPhone 18 Pro 256GB Silver", "color": "Silver", "storage": "256GB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJTD4CH/A", "description": "iPhone 18 Pro 512GB Silver", "color": "Silver", "storage": "512GB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJTH4CH/A", "description": "iPhone 18 Pro 1TB Silver", "color": "Silver", "storage": "1TB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJTM4CH/A", "description": "iPhone 18 Pro 2TB Silver", "color": "Silver", "storage": "2TB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJTA4CH/A", "description": "iPhone 18 Pro 256GB Glacier", "color": "Glacier", "storage": "256GB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJTF4CH/A", "description": "iPhone 18 Pro 512GB Glacier", "color": "Glacier", "storage": "512GB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJTK4CH/A", "description": "iPhone 18 Pro 1TB Glacier", "color": "Glacier", "storage": "1TB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJTP4CH/A", "description": "iPhone 18 Pro 2TB Glacier", "color": "Glacier", "storage": "2TB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJT94CH/A", "description": "iPhone 18 Pro 256GB Burgundy", "color": "Burgundy", "storage": "256GB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJTE4CH/A", "description": "iPhone 18 Pro 512GB Burgundy", "color": "Burgundy", "storage": "512GB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJTJ4CH/A", "description": "iPhone 18 Pro 1TB Burgundy", "color": "Burgundy", "storage": "1TB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJTN4CH/A", "description": "iPhone 18 Pro 2TB Burgundy", "color": "Burgundy", "storage": "2TB", "verified": false, "note": "Pattern-derived" }
+        ]
+      }
+    },
+    {
+      "model": "iPhone 18 Pro Max",
+      "display_inches": 6.9,
+      "internal_identifiers": ["iPhone19,3", "iPhone19,7"],
+      "colors": ["Black", "Silver", "Glacier", "Burgundy"],
+      "storage_options": ["256GB", "512GB", "1TB", "2TB"],
+      "regional_hardware_variants": [
+        {
+          "model_number": "A3473",
+          "emc_number": "9187",
+          "internal_identifier": "iPhone19,3",
+          "regions": ["United States", "Puerto Rico"],
+          "sim_type": "Dual eSIM (no physical SIM tray)",
+          "mmwave_5g": true,
+          "battery_mah": 5567,
+          "battery_source": "China 3C filing (not confirmed by Apple)"
+        },
+        {
+          "model_number": "A3716",
+          "emc_number": "9195",
+          "internal_identifier": "iPhone19,7",
+          "regions": [
+            "Canada",
+            "Mexico",
+            "Japan",
+            "Guam",
+            "U.S. Virgin Islands",
+            "Saudi Arabia",
+            "United Arab Emirates",
+            "Oman",
+            "Kuwait",
+            "Bahrain",
+            "Qatar"
+          ],
+          "sim_type": "Dual eSIM (no physical SIM tray)",
+          "mmwave_5g": false,
+          "battery_mah": 5567,
+          "battery_source": "China 3C filing (not confirmed by Apple)"
+        },
+        {
+          "model_number": "A3717",
+          "emc_number": "9196",
+          "internal_identifier": "iPhone19,7",
+          "regions": ["Global (Other countries and regions)"],
+          "sim_type": "Nano-SIM + Dual eSIM",
+          "mmwave_5g": false,
+          "battery_mah": 5391,
+          "battery_source": "Apple / EU energy label"
+        },
+        {
+          "model_number": "A3718",
+          "emc_number": "9197",
+          "internal_identifier": "iPhone19,7",
+          "regions": ["China mainland"],
+          "sim_type": "Dual Nano-SIM + eSIM",
+          "mmwave_5g": false,
+          "battery_mah": 5391,
+          "battery_source": "Apple / EU energy label"
+        }
+      ],
+      "retail_order_skus": {
+        "US_A3473": [
+          { "sku": "MJW44LL/A", "description": "iPhone 18 Pro Max 256GB Black", "color": "Black", "storage": "256GB", "price_usd": 1299, "verified": true, "note": "Confirmed by retailer listing: SHI; Abt (AT&T)" },
+          { "sku": "MJW84LL/A", "description": "iPhone 18 Pro Max 512GB Black", "color": "Black", "storage": "512GB", "price_usd": 1499, "verified": true, "note": "Confirmed by retailer listing: Best Buy, Abt (AT&T)" },
+          { "sku": "MJWD4LL/A", "description": "iPhone 18 Pro Max 1TB Black", "color": "Black", "storage": "1TB", "price_usd": 1899, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJWH4LL/A", "description": "iPhone 18 Pro Max 2TB Black", "color": "Black", "storage": "2TB", "price_usd": 2499, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJW54LL/A", "description": "iPhone 18 Pro Max 256GB Silver", "color": "Silver", "storage": "256GB", "price_usd": 1299, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T); matches AT&T item 6035G" },
+          { "sku": "MJW94LL/A", "description": "iPhone 18 Pro Max 512GB Silver", "color": "Silver", "storage": "512GB", "price_usd": 1499, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJWE4LL/A", "description": "iPhone 18 Pro Max 1TB Silver", "color": "Silver", "storage": "1TB", "price_usd": 1899, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJWJ4LL/A", "description": "iPhone 18 Pro Max 2TB Silver", "color": "Silver", "storage": "2TB", "price_usd": 2499, "verified": true, "note": "Confirmed by retailer listing: Best Buy, Abt (AT&T)" },
+          { "sku": "MJW74LL/A", "description": "iPhone 18 Pro Max 256GB Glacier", "color": "Glacier", "storage": "256GB", "price_usd": 1299, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJWC4LL/A", "description": "iPhone 18 Pro Max 512GB Glacier", "color": "Glacier", "storage": "512GB", "price_usd": 1499, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJWG4LL/A", "description": "iPhone 18 Pro Max 1TB Glacier", "color": "Glacier", "storage": "1TB", "price_usd": 1899, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJWL4LL/A", "description": "iPhone 18 Pro Max 2TB Glacier", "color": "Glacier", "storage": "2TB", "price_usd": 2499, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJW64LL/A", "description": "iPhone 18 Pro Max 256GB Burgundy", "color": "Burgundy", "storage": "256GB", "price_usd": 1299, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T), Provantage" },
+          { "sku": "MJWA4LL/A", "description": "iPhone 18 Pro Max 512GB Burgundy", "color": "Burgundy", "storage": "512GB", "price_usd": 1499, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJWF4LL/A", "description": "iPhone 18 Pro Max 1TB Burgundy", "color": "Burgundy", "storage": "1TB", "price_usd": 1899, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJWK4LL/A", "description": "iPhone 18 Pro Max 2TB Burgundy", "color": "Burgundy", "storage": "2TB", "price_usd": 2499, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T); SHI" }
+        ],
+        "China_A3718": [
+          { "sku": "MJY64CH/A", "description": "iPhone 18 Pro Max 256GB Black", "color": "Black", "storage": "256GB", "verified": false, "note": "Listed by EveryMac, marked provisional" },
+          { "sku": "MJYA4CH/A", "description": "iPhone 18 Pro Max 512GB Black", "color": "Black", "storage": "512GB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJYF4CH/A", "description": "iPhone 18 Pro Max 1TB Black", "color": "Black", "storage": "1TB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJYK4CH/A", "description": "iPhone 18 Pro Max 2TB Black", "color": "Black", "storage": "2TB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJY74CH/A", "description": "iPhone 18 Pro Max 256GB Silver", "color": "Silver", "storage": "256GB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJYC4CH/A", "description": "iPhone 18 Pro Max 512GB Silver", "color": "Silver", "storage": "512GB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJYG4CH/A", "description": "iPhone 18 Pro Max 1TB Silver", "color": "Silver", "storage": "1TB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJYL4CH/A", "description": "iPhone 18 Pro Max 2TB Silver", "color": "Silver", "storage": "2TB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJY94CH/A", "description": "iPhone 18 Pro Max 256GB Glacier", "color": "Glacier", "storage": "256GB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJYE4CH/A", "description": "iPhone 18 Pro Max 512GB Glacier", "color": "Glacier", "storage": "512GB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJYJ4CH/A", "description": "iPhone 18 Pro Max 1TB Glacier", "color": "Glacier", "storage": "1TB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJYN4CH/A", "description": "iPhone 18 Pro Max 2TB Glacier", "color": "Glacier", "storage": "2TB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJY84CH/A", "description": "iPhone 18 Pro Max 256GB Burgundy", "color": "Burgundy", "storage": "256GB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJYD4CH/A", "description": "iPhone 18 Pro Max 512GB Burgundy", "color": "Burgundy", "storage": "512GB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJYH4CH/A", "description": "iPhone 18 Pro Max 1TB Burgundy", "color": "Burgundy", "storage": "1TB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJYM4CH/A", "description": "iPhone 18 Pro Max 2TB Burgundy", "color": "Burgundy", "storage": "2TB", "verified": false, "note": "Pattern-derived" }
+        ]
+      }
+    }
+  ]
+}
