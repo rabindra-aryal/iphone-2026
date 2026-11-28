@@ -1,6 +1,6 @@
 # Changelog
 
-## 2026-11-27 (initial release)
+## 2026-11-27 (initial upload)
 
 - iPhone 18 Pro and iPhone 18 Pro Max: 8 regional variants with model numbers, EMC numbers, identifiers, regions, SIM types, mmWave support and battery capacities.
 - 64 retail SKUs (US and China), each with description, color and storage; US SKUs also include the unlocked price.
