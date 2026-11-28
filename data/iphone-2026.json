@@ -1,7 +1,6 @@
 {
-  "lineup": "iPhone 18",
-  "announced": "2026-09-09",
-  "released": "2026-09-18",
+  "catalog": "Apple iPhone 2026",
+  "year": 2026,
   "audit_metadata": {
     "last_verified": "2026-11-27",
     "sources": [
@@ -13,14 +12,18 @@
       "https://www.abt.com (AT&T iPhone 18 Pro/Pro Max listings)",
       "https://www.bestbuy.com (AT&T iPhone 18 Pro Max listings)",
       "https://www.shi.com",
-      "https://provantage.com"
+      "https://provantage.com",
+      "https://support.apple.com/en-us/108044",
+      "https://support.apple.com/148588",
+      "https://everymac.com/systems/apple/iphone/all-iphone-duo-models.html"
     ],
     "data_notes": [
-      "Covers iPhone 18-branded models only. iPhone Duo (foldable, announced the same day) is not included.",
-      "battery_mah for eSIM-only models comes from China 3C regulatory filings; Apple has only published nano-SIM capacities (EU energy labels).",
-      "Retail order SKUs cover US and China mainland only. All 32 US SKUs confirmed against retailer listings (Abt, Best Buy, SHI, Provantage); AT&T-model listings use the same LL/A part numbers as unlocked. AT&T and T-Mobile websites do not show Apple part numbers. China SKUs unverified.",
+      "Apple iPhone models launched or announced in 2026: iPhone 18 product line (iPhone 18 Pro, iPhone 18 Pro Max; iPhone 18 and 18e unreleased) and iPhone Duo product line. Models reference their line via product_line.",
+      "battery_mah: nano-SIM figures and iPhone Duo from Apple's EU energy labels; eSIM-only iPhone 18 Pro/Pro Max figures from iFixit teardowns, matching China 3C filings.",
+      "Retail order SKUs: iPhone 18 Pro/Pro Max cover US and China mainland; iPhone Duo covers US only. All 40 US SKUs confirmed against retailer listings (Abt, Best Buy, SHI, Provantage); AT&T-model listings use the same LL/A part numbers as unlocked. China SKUs for iPhone 18 Pro/Pro Max unverified.",
       "EMC numbers and SIM types per EveryMac (marked provisional there).",
-      "price_usd is Apple's unlocked US price at launch; verified flag refers to the SKU number only, not description or price."
+      "price_usd is Apple's unlocked US price at launch; verified flag refers to the SKU number only, not description or price.",
+      "iPhone Duo is eSIM-only in every region, uses Apple's C2 modem in all variants, and has mmWave only in the US model (A3447)."
     ],
     "audit_notes": [
       "China A3715 and A3718 SIM type set to Dual Nano-SIM + eSIM; global A3714 and A3717 set to Nano-SIM + Dual eSIM (per EveryMac).",
@@ -30,22 +33,23 @@
       "Per-SKU verified flag and note added. 2026-11-27: all 32 US SKUs confirmed via retailer listings (color and storage matched, none contradicted). China SKUs unverified.",
       "Expanded UAE to United Arab Emirates.",
       "Replaced release_year with announced (2026-09-09) and released (2026-09-18) dates.",
-      "Added description (Apple store naming: model, storage, color) to all SKUs and unlocked US price_usd to US SKUs, per apple.com store, 2026-11-27."
+      "Added description (Apple store naming: model, storage, color) to all SKUs and unlocked US price_usd to US SKUs, per apple.com store, 2026-11-27.",
+      "2026-11-27: eSIM-only iPhone 18 Pro/Pro Max battery_source upgraded to iFixit teardown (values unchanged). iPhone 18 Pro/Pro Max regions confirmed against Apple's Identify your iPhone model page.",
+      "2026-11-27: Restructured: product_lines list added (iPhone 18, iPhone Duo); models reference their line via product_line; each model has status, announced and released; unreleased models moved into models with status 'unreleased'. File renamed to iphone-2026.json.",
+      "2026-11-27: Added iPhone Duo (4 variants, 8 US SKUs verified via Abt AT&T listings, US prices, EU-label battery). Regions per Apple's Identify your iPhone model page."
     ]
   },
-  "unreleased_models": [
-    {
-      "model": "iPhone 18",
-      "status": "Unreleased (expected early 2027)"
-    },
-    {
-      "model": "iPhone 18e",
-      "status": "Unreleased (expected early 2027)"
-    }
+  "product_lines": [
+    { "id": "iphone-18", "name": "iPhone 18", "brand": "Apple", "category": "iPhone" },
+    { "id": "iphone-duo", "name": "iPhone Duo", "brand": "Apple", "category": "iPhone" }
   ],
   "models": [
     {
       "model": "iPhone 18 Pro",
+      "product_line": "iphone-18",
+      "status": "released",
+      "announced": "2026-09-09",
+      "released": "2026-09-18",
       "display_inches": 6.3,
       "internal_identifiers": ["iPhone19,2"],
       "colors": ["Black", "Silver", "Glacier", "Burgundy"],
@@ -59,7 +63,7 @@
           "sim_type": "Dual eSIM (no physical SIM tray)",
           "mmwave_5g": true,
           "battery_mah": 4288,
-          "battery_source": "China 3C filing (not confirmed by Apple)"
+          "battery_source": "iFixit teardown; China 3C filing"
         },
         {
           "model_number": "A3713",
@@ -81,7 +85,7 @@
           "sim_type": "Dual eSIM (no physical SIM tray)",
           "mmwave_5g": false,
           "battery_mah": 4288,
-          "battery_source": "China 3C filing (not confirmed by Apple)"
+          "battery_source": "iFixit teardown; China 3C filing"
         },
         {
           "model_number": "A3714",
@@ -145,6 +149,10 @@
     },
     {
       "model": "iPhone 18 Pro Max",
+      "product_line": "iphone-18",
+      "status": "released",
+      "announced": "2026-09-09",
+      "released": "2026-09-18",
       "display_inches": 6.9,
       "internal_identifiers": ["iPhone19,3", "iPhone19,7"],
       "colors": ["Black", "Silver", "Glacier", "Burgundy"],
@@ -158,7 +166,7 @@
           "sim_type": "Dual eSIM (no physical SIM tray)",
           "mmwave_5g": true,
           "battery_mah": 5567,
-          "battery_source": "China 3C filing (not confirmed by Apple)"
+          "battery_source": "iFixit teardown; China 3C filing"
         },
         {
           "model_number": "A3716",
@@ -180,7 +188,7 @@
           "sim_type": "Dual eSIM (no physical SIM tray)",
           "mmwave_5g": false,
           "battery_mah": 5567,
-          "battery_source": "China 3C filing (not confirmed by Apple)"
+          "battery_source": "iFixit teardown; China 3C filing"
         },
         {
           "model_number": "A3717",
@@ -241,6 +249,87 @@
           { "sku": "MJYM4CH/A", "description": "iPhone 18 Pro Max 2TB Burgundy", "color": "Burgundy", "storage": "2TB", "verified": false, "note": "Pattern-derived" }
         ]
       }
-    }
+    },
+    {
+      "model": "iPhone Duo",
+      "product_line": "iphone-duo",
+      "status": "released",
+      "announced": "2026-09-09",
+      "released": "2026-10-23",
+      "form_factor": "Foldable",
+      "display_inches": 7.6,
+      "outer_display_inches": 5.4,
+      "internal_identifiers": ["iPhone19,4"],
+      "colors": ["Night Sky", "Star White"],
+      "storage_options": ["256GB", "512GB", "1TB", "2TB"],
+      "regional_hardware_variants": [
+        {
+          "model_number": "A3447",
+          "emc_number": "9188",
+          "internal_identifier": "iPhone19,4",
+          "regions": ["United States", "Puerto Rico"],
+          "sim_type": "Dual eSIM (no physical SIM tray)",
+          "mmwave_5g": true,
+          "battery_mah": 4883,
+          "battery_source": "Apple / EU energy label (same worldwide, eSIM-only)"
+        },
+        {
+          "model_number": "A3719",
+          "emc_number": "9198",
+          "internal_identifier": "iPhone19,4",
+          "regions": [
+            "Bahrain",
+            "Canada",
+            "Guam",
+            "Japan",
+            "Kuwait",
+            "Mexico",
+            "Oman",
+            "Qatar",
+            "Saudi Arabia",
+            "United Arab Emirates",
+            "U.S. Virgin Islands"
+          ],
+          "sim_type": "Dual eSIM (no physical SIM tray)",
+          "mmwave_5g": false,
+          "battery_mah": 4883,
+          "battery_source": "Apple / EU energy label (same worldwide, eSIM-only)"
+        },
+        {
+          "model_number": "A3720",
+          "emc_number": "9203",
+          "internal_identifier": "iPhone19,4",
+          "regions": ["Global (Other countries and regions)"],
+          "sim_type": "Dual eSIM (no physical SIM tray)",
+          "mmwave_5g": false,
+          "battery_mah": 4883,
+          "battery_source": "Apple / EU energy label (same worldwide, eSIM-only)"
+        },
+        {
+          "model_number": "A3721",
+          "emc_number": "9204",
+          "internal_identifier": "iPhone19,4",
+          "regions": ["China mainland"],
+          "sim_type": "Dual eSIM (no physical SIM tray)",
+          "mmwave_5g": false,
+          "battery_mah": 4883,
+          "battery_source": "Apple / EU energy label (same worldwide, eSIM-only)"
+        }
+      ],
+      "retail_order_skus": {
+        "US_A3447": [
+          { "sku": "MK1F4LL/A", "description": "iPhone Duo 256GB Night Sky", "color": "Night Sky", "storage": "256GB", "price_usd": 1999, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MK1H4LL/A", "description": "iPhone Duo 512GB Night Sky", "color": "Night Sky", "storage": "512GB", "price_usd": 2199, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MK1L4LL/A", "description": "iPhone Duo 1TB Night Sky", "color": "Night Sky", "storage": "1TB", "price_usd": 2599, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MK1R4LL/A", "description": "iPhone Duo 2TB Night Sky", "color": "Night Sky", "storage": "2TB", "price_usd": 3199, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MK1E4LL/A", "description": "iPhone Duo 256GB Star White", "color": "Star White", "storage": "256GB", "price_usd": 1999, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MK1G4LL/A", "description": "iPhone Duo 512GB Star White", "color": "Star White", "storage": "512GB", "price_usd": 2199, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MK1J4LL/A", "description": "iPhone Duo 1TB Star White", "color": "Star White", "storage": "1TB", "price_usd": 2599, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MK1Q4LL/A", "description": "iPhone Duo 2TB Star White", "color": "Star White", "storage": "2TB", "price_usd": 3199, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" }
+        ]
+      }
+    },
+    { "model": "iPhone 18", "product_line": "iphone-18", "status": "unreleased", "expected": "Early 2027" },
+    { "model": "iPhone 18e", "product_line": "iphone-18", "status": "unreleased", "expected": "Early 2027" }
   ]
 }
