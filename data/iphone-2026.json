@@ -1,5 +1,5 @@
 {
-  "catalog": "Apple iPhone 2026",
+  "catalog": "Apple iPhone 2026"    #removed comma to test the validator.
   "year": 2026,
   "audit_metadata": {
     "last_verified": "2026-11-27",
