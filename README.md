@@ -66,7 +66,7 @@ SKU lists are named `<market>_<model number>`, so `US_A3473` means "US SKUs for 
 
 | Field | Example | Meaning |
 |---|---|---|
-| `model_number` | `A3473` | Apple's regulatory model number, printed inside the USB-C port and shown in Settings → General → About |
+| `model_number` | `A3473` | Apple's regulatory model number, printed inside the USB-C port and shown in Settings → General → About. Tap the model number row to switch from the part number to the model number |
 | `emc_number` | `9187` | Apple's internal electromagnetic compatibility ID for the hardware, used in regulatory filings. Always 1:1 with the model number |
 | `internal_identifier` | `iPhone19,3` | What software sees (for example, the device model string an app reads) |
 | `regions` | `["United States", "Puerto Rico"]` | Where this hardware is sold |
