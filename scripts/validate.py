@@ -10,7 +10,7 @@ VARIANT_FIELDS = {"model_number", "emc_number", "internal_identifier", "regions"
                   "sim_type", "mmwave_5g", "battery_mah", "battery_source"}
 SKU_FIELDS = {"sku", "description", "color", "storage", "verified", "note"}
 RELEASED_FIELDS = {"announced", "released", "internal_identifiers", "colors",
-                   "storage_options", "regional_hardware_variants", "retail_order_skus"}
+                   "storage_options", "regional_hardware_variants", "retail_order_skus", "links"}
 
 errors = []
 
@@ -52,6 +52,9 @@ def main():
 
         missing = RELEASED_FIELDS - m.keys()
         check(not missing, f"{name}: missing {sorted(missing)}")
+        links = m.get("links", {})
+        for key in ("tech_specs", "product_page"):
+            check(str(links.get(key, "")).startswith("https://"), f"{name}: links.{key} must be an https URL")
         variants = m.get("regional_hardware_variants", [])
         model_numbers = set()
         for v in variants:

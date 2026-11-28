@@ -43,6 +43,7 @@ iphone-2026.json
     │   ├── product_line: "iphone-18"
     │   ├── status: "released"
     │   ├── announced: "2026-09-09", released: "2026-09-18"
+    │   ├── links: { tech_specs, product_page }
     │   ├── display_inches: 6.3
     │   ├── internal_identifiers: ["iPhone19,2"]
     │   ├── colors: [Black, Silver, Glacier, Burgundy]
@@ -72,6 +73,7 @@ iphone-2026.json
     │   ├── product_line: "iphone-duo"
     │   ├── status: "released"
     │   ├── announced: "2026-09-09", released: "2026-10-23"
+    │   ├── links: { tech_specs, product_page }
     │   ├── form_factor: "Foldable"
     │   ├── display_inches: 7.6 (inner), outer_display_inches: 5.4
     │   ├── internal_identifiers: ["iPhone19,4"]
@@ -106,12 +108,15 @@ SKU lists are named `<market>_<model number>`, so `US_A3473` means "US SKUs for 
 | `form_factor` | `Foldable` | Only set for iPhone Duo |
 | `display_inches` | `7.6` | Main display (inner display on iPhone Duo) |
 | `outer_display_inches` | `5.4` | Outer display (iPhone Duo only) |
+| `links` | `{ "tech_specs": "https://support.apple.com/148588", "product_page": "https://www.apple.com/iphone-duo/" }` | Apple's official tech specs page and product page (released models only) |
+
+The dataset links to Apple's official pages instead of including product images. Apple doesn't offer a public image library, and images on apple.com are copyrighted, so get images through whatever license you have (for example, Apple's affiliate program or a carrier partner agreement).
 
 ### Regional hardware variants
 
 | Field | Example | Meaning |
 |---|---|---|
-| `model_number` | `A3473` | Apple's regulatory model number, printed inside the USB-C port. In Settings → General → About, tap the Model Number row to switch from the part number (e.g. MJQ74LL/A) to the model number (e.g. A3472) |
+| `model_number` | `A3473` | Apple's regulatory model number, printed inside the USB-C port and shown in Settings → General → About. Tap the model number row to switch from the part number to the model number |
 | `emc_number` | `9187` | Apple's internal electromagnetic compatibility ID for the hardware, used in regulatory filings. Always 1:1 with the model number |
 | `internal_identifier` | `iPhone19,3` | What software sees (for example, the device model string an app reads) |
 | `regions` | `["United States", "Puerto Rico"]` | Where this hardware is sold |

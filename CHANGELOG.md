@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-27 (official links)
+
+- Added `links` to every released model: `tech_specs` (Apple Support tech specs page) and `product_page` (apple.com product page).
+- No image URLs: Apple has no public product image library, and apple.com images are copyrighted.
+- Validator now requires `links` with https URLs on released models.
+
 ## 2026-11-27 (restructure + iPhone Duo)
 
 - Renamed the data file to `data/iphone-2026.json`.
@@ -11,7 +17,7 @@
 - eSIM-only iPhone 18 Pro/Pro Max battery source upgraded to iFixit teardowns (values unchanged).
 - Validator and examples updated for the new structure.
 
-## 2026-11-27 (initial release)
+## 2026-11-27 (initial upload)
 
 - iPhone 18 Pro and iPhone 18 Pro Max: 8 regional variants with model numbers, EMC numbers, identifiers, regions, SIM types, mmWave support and battery capacities.
 - 64 retail SKUs (US and China), each with description, color and storage; US SKUs also include the unlocked price.

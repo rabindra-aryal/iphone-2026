@@ -15,7 +15,9 @@
       "https://provantage.com",
       "https://support.apple.com/en-us/108044",
       "https://support.apple.com/148588",
-      "https://everymac.com/systems/apple/iphone/all-iphone-duo-models.html"
+      "https://everymac.com/systems/apple/iphone/all-iphone-duo-models.html",
+      "https://www.apple.com/iphone-18-pro/",
+      "https://www.apple.com/iphone-duo/"
     ],
     "data_notes": [
       "Apple iPhone models launched or announced in 2026: iPhone 18 product line (iPhone 18 Pro, iPhone 18 Pro Max; iPhone 18 and 18e unreleased) and iPhone Duo product line. Models reference their line via product_line.",
@@ -36,7 +38,8 @@
       "Added description (Apple store naming: model, storage, color) to all SKUs and unlocked US price_usd to US SKUs, per apple.com store, 2026-11-27.",
       "2026-11-27: eSIM-only iPhone 18 Pro/Pro Max battery_source upgraded to iFixit teardown (values unchanged). iPhone 18 Pro/Pro Max regions confirmed against Apple's Identify your iPhone model page.",
       "2026-11-27: Restructured: product_lines list added (iPhone 18, iPhone Duo); models reference their line via product_line; each model has status, announced and released; unreleased models moved into models with status 'unreleased'. File renamed to iphone-2026.json.",
-      "2026-11-27: Added iPhone Duo (4 variants, 8 US SKUs verified via Abt AT&T listings, US prices, EU-label battery). Regions per Apple's Identify your iPhone model page."
+      "2026-11-27: Added iPhone Duo (4 variants, 8 US SKUs verified via Abt AT&T listings, US prices, EU-label battery). Regions per Apple's Identify your iPhone model page.",
+      "2026-11-27: Added links (tech_specs, product_page) to each released model. No image URLs: Apple has no public product image library, and apple.com images are copyrighted."
     ]
   },
   "product_lines": [
@@ -50,6 +53,10 @@
       "status": "released",
       "announced": "2026-09-09",
       "released": "2026-09-18",
+      "links": {
+        "tech_specs": "https://support.apple.com/148590",
+        "product_page": "https://www.apple.com/iphone-18-pro/"
+      },
       "display_inches": 6.3,
       "internal_identifiers": ["iPhone19,2"],
       "colors": ["Black", "Silver", "Glacier", "Burgundy"],
@@ -153,6 +160,10 @@
       "status": "released",
       "announced": "2026-09-09",
       "released": "2026-09-18",
+      "links": {
+        "tech_specs": "https://support.apple.com/148591",
+        "product_page": "https://www.apple.com/iphone-18-pro/"
+      },
       "display_inches": 6.9,
       "internal_identifiers": ["iPhone19,3", "iPhone19,7"],
       "colors": ["Black", "Silver", "Glacier", "Burgundy"],
@@ -256,6 +267,10 @@
       "status": "released",
       "announced": "2026-09-09",
       "released": "2026-10-23",
+      "links": {
+        "tech_specs": "https://support.apple.com/148588",
+        "product_page": "https://www.apple.com/iphone-duo/"
+      },
       "form_factor": "Foldable",
       "display_inches": 7.6,
       "outer_display_inches": 5.4,
