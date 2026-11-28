@@ -118,7 +118,7 @@
       "retail_order_skus": {
         "US_A3472": [
           { "sku": "MJQ34LL/A", "description": "iPhone 18 Pro 256GB Black", "color": "Black", "storage": "256GB", "price_usd": 1199, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
-          { "sku": "MJQ74LL/A", "description": "iPhone 18 Pro 512GB Black", "color": "Black", "storage": "512GB", "price_usd": 1399, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
+          { "sku": "MJQ34LL/A", "description": "iPhone 18 Pro 512GB Black", "color": "Black", "storage": "512GB", "price_usd": 1399, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
           { "sku": "MJQC4LL/A", "description": "iPhone 18 Pro 1TB Black", "color": "Black", "storage": "1TB", "price_usd": 1799, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
           { "sku": "MJQG4LL/A", "description": "iPhone 18 Pro 2TB Black", "color": "Black", "storage": "2TB", "price_usd": 2399, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
           { "sku": "MJQ44LL/A", "description": "iPhone 18 Pro 256GB Silver", "color": "Silver", "storage": "256GB", "price_usd": 1199, "verified": true, "note": "Confirmed by retailer listing: Abt (AT&T)" },
@@ -136,7 +136,7 @@
         ],
         "China_A3715": [
           { "sku": "MJT74CH/A", "description": "iPhone 18 Pro 256GB Black", "color": "Black", "storage": "256GB", "verified": false, "note": "Listed by EveryMac, marked provisional" },
-          { "sku": "MJTC4CH/A", "description": "iPhone 18 Pro 512GB Black", "color": "Black", "storage": "512GB", "verified": false, "note": "Pattern-derived" },
+          { "sku": "MJT74CH/A", "description": "iPhone 18 Pro 512GB Black", "color": "Black", "storage": "512GB", "verified": false, "note": "Pattern-derived" },
           { "sku": "MJTG4CH/A", "description": "iPhone 18 Pro 1TB Black", "color": "Black", "storage": "1TB", "verified": false, "note": "Pattern-derived" },
           { "sku": "MJTL4CH/A", "description": "iPhone 18 Pro 2TB Black", "color": "Black", "storage": "2TB", "verified": false, "note": "Pattern-derived" },
           { "sku": "MJT84CH/A", "description": "iPhone 18 Pro 256GB Silver", "color": "Silver", "storage": "256GB", "verified": false, "note": "Pattern-derived" },
